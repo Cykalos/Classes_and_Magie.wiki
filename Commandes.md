@@ -1,5 +1,7 @@
 # Commandes, permissions et API
 
+🇫🇷 Français · [🇬🇧 English](EN-Commands)
+
 ## Joueurs
 
 | Commande | Description |

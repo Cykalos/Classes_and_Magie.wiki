@@ -1,5 +1,7 @@
 # Gemmes et joaillerie
 
+🇫🇷 Français · [🇬🇧 English](EN-Gems-and-jewelcrafting)
+
 Fichier : `gems.yml`.
 
 ## Le parcours d'une gemme

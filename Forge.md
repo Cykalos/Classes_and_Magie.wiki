@@ -1,5 +1,7 @@
 # Forge
 
+🇫🇷 Français · [🇬🇧 English](EN-Forge)
+
 Fichier : `forge.yml`.
 
 ## Principe
