@@ -14,6 +14,7 @@
 *   [Faiblesses](Faiblesses) · [Weaknesses](EN-Weaknesses)
 *   [Progression](Progression) · [EN](EN-Progression)
 *   [Quêtes](Quêtes) · [Quests](EN-Quests)
+*   [Titres](Titres) · [Titles](EN-Titles)
 
 **Artisanat · Crafting**
 
