@@ -13,6 +13,7 @@
 *   [Races et traits](Races-et-traits) · [Races and traits](EN-Races-and-traits)
 *   [Faiblesses](Faiblesses) · [Weaknesses](EN-Weaknesses)
 *   [Progression](Progression) · [EN](EN-Progression)
+*   [Quêtes](Quêtes) · [Quests](EN-Quests)
 
 **Artisanat · Crafting**
 

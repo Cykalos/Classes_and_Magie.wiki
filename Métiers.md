@@ -2,7 +2,7 @@
 
 🇫🇷 Français · [🇬🇧 English](EN-Jobs)
 
-Fichier : `jobs.yml`. Menu : `/metier`.
+Fichier : `metiers/jobs.yml`. Menu : `/metier`.
 
 ## Principe
 

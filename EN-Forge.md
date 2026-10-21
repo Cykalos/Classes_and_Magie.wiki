@@ -2,7 +2,7 @@
 
 [🇫🇷 Français](Forge) · 🇬🇧 English
 
-File: `forge.yml`.
+File: `metiers/forge.yml`.
 
 ## Principle
 
